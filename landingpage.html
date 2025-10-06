@@ -1,101 +1,99 @@
 <!DOCTYPE html>
 <html lang="en">
-    <style>
-        html{padding: 0; margin: 0 };
-        div {
-          width: 100%;  
-          display:inline-block;
-        }
-        </style>
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Moon Child English Center</title>
+  <link rel="stylesheet" href="style.css">
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
 </head>
-<body style="background-color: rgb(245, 245, 245); width: 100%; margin:0px; padding:0px; box-sizing: border-box;">
-    <!-- header -->
-    <header style="background-color: rgb(95, 122, 85);">
-        <h1 style="color: rgb(230, 233, 235); font:200; text-align: center;">Moon child English center</h1>
-    </header>
-    <!-- Main -->
-    <div style="background-color: rgb(249, 254, 249); margin-top: 40px; width: 90%; margin: auto;">
-        <p style="color: rgb(16, 15, 15);"><b>Welcome to Moon Child Enlish Center</b>at english moonchild center, 
-            we bellieve that every child is a bright star full of potential. our mission is to nurture young minds through engaging, creative, and effective engkish learning experiences. 
-        whether your child is beginning their english journey or looking to strengthen their skills, we provide a warm supportive environment where confidence and curiosity grow together.
-        With experienced teachers, interactive lessons, and a passion for language,<b>Moon Child English Center</b> is more than just a classroom, it's a space where imagination takes flight 
-        and futures are shaped.
-        Join us as wev light the path to language success. One child, One dream, One wordat a time.</p>
-    </div>
-   
+<body>
+  <header>
+    <h1>Moon Child English Center</h1>
+  </header>
 
+  <section class="intro">
+    <p><strong>Welcome to Moon Child English Center.</strong>  
+      At Moon Child, we believe that every child is a bright star full of potential. Our mission is to nurture young minds through engaging, creative, and effective English learning experiences.  
+      Whether your child is beginning their English journey or strengthening their skills, we provide a warm and supportive environment where confidence and curiosity grow together.  
+      With experienced teachers, interactive lessons, and a passion for language, <strong>Moon Child English Center</strong> is more than just a classroom—it’s a space where imagination takes flight and futures are shaped.  
+      Join us as we light the path to language success. One child, one dream, one word at a time.
+    </p>
+  </section>
+
+  <section class="books">
+    <div class="book-card">
+      <strong>English Time</strong>
+      <p>This series is perfect for young learners. It’s full of new words, interesting pictures, and fun stories.</p>
+      <img src="IMG/00000000000000.jpg" alt="English Time book series">
+    </div>
+
+    <div class="book-card">
+      <strong>Big English</strong>
+      <p>Great for teenage learners—colorful visuals and engaging stories that capture attention.</p>
+      <img src="IMG/Big-English-Book-Series-1 (1).jpg" alt="Big English book series">
+    </div>
+
+    <div class="book-card">
+      <strong>Four Corners</strong>
+      <p>Designed for adult learners with practical language and real-life communication skills.</p>
+      <img src="IMG/foru-corners-1st-Edition.jpg" alt="Four Corners book series">
+    </div>
+  </section>
+
+  <table>
+    <tr>
+      <th>Age</th>
+      <th>Category</th>
+      <th>Books</th>
+    </tr>
+    <tr>
+      <td>5-12</td>
+      <td>Young</td>
+      <td>English Time</td>
+    </tr>
+    <tr>
+      <td>13-19</td>
+      <td>Teen</td>
+      <td>Big English</td>
+    </tr>
+    <tr>
+      <td>20-70</td>
+      <td>Adult</td>
+      <td>Four Corners</td>
+    </tr>
+  </table>
+
+  <section class="ECL-closing">
+    <p> In Moon child english center we try to follow ECL methodes for teaching which is the newest and the best in hand. for more information you can check
+    their website.
+    <a href="https://elc.edu/english-courses/teaching-methods/" class="ECL-edu">Check the ECL Website</a> 
+    </p>
+  </section>
+
+  <section class="contact-section">
+    <h2>Contact Us</h2>
+    <p>☎️ <strong><em>Telephone:</em></strong> 123456</p>
+    <p>📧 <strong><em>Email:</em></strong> Moonchildenglishcenter@gmail.ir</p>
+  </section>
+
+  <footer>
     <div>
+      <h2>Get to know our institute</h2>
+      <h4>Complete the form to join us:</h4>
+      <form>
+        <label for="name">Name:</label>
+        <input id="name" type="text" name="Name" placeholder="Your name">
 
-        <div style=" display:flex; gap: 30px; justify-content: space-around; margin: auto; width: 90%; margin-top: 50px;">
-            <div style="background-color:rgb(197, 242, 205); width: 520px; height:400px; padding: 20px;"><b>English Time</b> This series of book is appropriate for our young learners,
-            it's full of new words intresting pictures and stories that are eye catching.
-            <img src="Big-English-Book-Series-1.jpg" style="width: 80%; margin:auto; align-items: center;"></div>
-            <div style="background-color:rgb(197, 242, 205);width: 520px; height:400px; padding: 20px;"><b>Big English</b>This series of book is appropriate for our teenage learners,
-                it's full of new words intresting pictures and stories that are eye catching.
-            <img src="00000000000000.jpg" style="width: 80%; margin:auto; align-items: center;"></div>
-            <div style="background-color:rgb(197, 242, 205);width: 520px; height:400px; padding: 20px;"><b>Four Corners</b>This series of book is appropriate for our adult learners,
-                it's full of new words intresting pictures and stories that are eye catching.
-            <img src="foru-corners-1st-Edition.jpg" style="width: 80%; margin:auto; align-items: center;"></div>
-        </div>
+        <label for="email">Email:</label>
+        <input id="email" type="email" name="Email" placeholder="Your email">
 
+        <label for="phone">Phone:</label>
+        <input id="phone" type="tel" name="Number" placeholder="Your number">
+
+        <button type="submit">Join Now</button>
+      </form>
     </div>
-    <table style="width:50% ; border-color: rgb(95, 122, 85); margin-top: 50px;" border="1px" align="center">
-        <tr>
-            <th>age</th>
-            <th>age range</th>
-            <th>Books</th>
-        </tr>
-        <tr>
-            <td>5-12</td>
-            <td>Young</td>
-            <td>English time</td> 
-        </tr>
-        <tr>
-            <td>13-19</td>
-            <td>Teen</td>
-            <td>Big english</td>
-        </tr>
-        <tr>
-            <td>20-70</td>
-            <td>Adult</td>
-            <td>Four Corners</td>
-        </tr>
-
-    </table>
-
-    <!-- Article -->
-
-    <footer style="background-color: rgb(95, 122, 85); margin-top: 50px; line-height: 10px; display: flex">
-    
-        <div>
-        </br>
-        <h2 style="text-align: center">Get to know our institue</h2>
-    <div>
-        <h4 style="text-align: left;"> Complete the form here to join to our institue.</h4>
-        <form>
-            <titlr> Name:</titlr>
-            <input type="text" name="Name" placeholder="Name">
-            <br>
-            <titlr> Email:</titlr>
-            <input type="email" name="Email" placeholder="Email">
-            <br>
-            <titlr> Number:</titlr>
-            <input type="number" name="number" placeholder="Number">
-        </div>
-        <div>
-        <h4 style="justify-content: flex; text-align: right;"> Contact Us</h4>
-        <p style="text-align: right; padding: right 20px;"> ☎️ <b><i>Telephone:</i></b>123456</p>
-        <p style="text-align: right; padding-right: 20px;">📧<b><i>Email:</i></b> Moonchildenglishcenter@gmail.ir</p>
-        </div>
-        </form>
-    </div>
-    </footer>
-    </div>
-
+  </footer>
 </body>
 </html>
